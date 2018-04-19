@@ -1,5 +1,3 @@
-### Ülespanek ja käitamine Heroku pilves
-
 * `git clone https://github.com/e-gov/TARA-Demo` Kloonige TARA-Demo git repo lokaalsesse masinasse.
 * [registreerige oma klientrakendus](docs/Registreerimine.md)
 * Avage Herokus konto.
